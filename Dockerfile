@@ -1,4 +1,4 @@
-FROM amazoncorretto:21-alpine
+FROM amazoncorretto:26-alpine
 ENTRYPOINT ["/usr/bin/artist-service.sh"]
 
 COPY artist-service.sh /usr/bin/artist-service.sh
